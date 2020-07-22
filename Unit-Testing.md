@@ -1,5 +1,3 @@
-# Unit Testing
-
 We use [Jest](https://jestjs.io/) and [@vue/test-utils](https://vue-test-utils.vuejs.org/) for our unit testing. Unit tests help us be sure that our components work as intended.
 
 ## Factory
