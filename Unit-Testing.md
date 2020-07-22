@@ -108,13 +108,26 @@ jest.mock('mapbox-gl/dist/mapbox-gl', () => ({
 }))
 ```
 
+## Coverage
+
+To get coverage reports, cd into the project directory and run `npm run test:coverage`. This will generate a static site in the `coverage/lcov-report/` directory. Once generated, you can use the [`Chrome Web Server Extension`](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb?hl=en) or simply open the `index.html` file in your browser to view coverage info.
+
+## Snapshots
+
+Jest's [Snapshot Testing](https://jestjs.io/docs/en/snapshot-testing) is a great way to check component templates to avoid any potential visual regression. It takes a snapshot of the component's markup and stores it in a very small file. These files **should** be committed and tracked. Any changes to the component template that are not in the snapshot file will cause the test to fail. If you are intentionally changing a component's markup and need to update your snapshots, cd to the project root then run `npm run snapshot:update`. This will remove obsolete snapshots and update snapshot files to the new HTML.
+
 ## Resources
+
+### Official Docs
+
+- [`Jest`](https://jestjs.io/)
+- [`@vue/test-utils`](https://vue-test-utils.vuejs.org/)
 
 ### Guides
 
-- [Vue Testing Handbook](https://lmiller1990.github.io/vue-testing-handbook/)
-- [Vue Mastery - Unit Testing](https://www.vuemastery.com/courses/unit-testing/what-to-test/)
+- [`Vue Testing Handbook`](https://lmiller1990.github.io/vue-testing-handbook/)
+- [`Vue Mastery - Unit Testing`](https://www.vuemastery.com/courses/unit-testing/what-to-test/)
 
 ### Tooling
 
-- [vscode-jest](https://marketplace.visualstudio.com/items?itemName=Orta.vscode-jest)
+- [`vscode-jest`](https://marketplace.visualstudio.com/items?itemName=Orta.vscode-jest)
